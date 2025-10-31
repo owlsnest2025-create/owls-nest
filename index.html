@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Owl's Nest | West Peoria, IL</title>
+  <meta name="description" content="Neighborhood bar in West Peoria, IL. Cold drinks, game-day specials, and good vibes. Come hang at The Owl's Nest." />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🦉</text></svg>">
+
+  <!-- Open Graph for social sharing -->
+  <meta property="og:title" content="The Owl's Nest | West Peoria, IL" />
+  <meta property="og:description" content="Neighborhood bar in West Peoria, IL. Cold drinks, game-day specials, and good vibes." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1604908176997-43192b0d7a33?q=80&w=1600&auto=format&fit=crop" />
+  <meta property="og:url" content="https://example.com" />
+
+  <style>
+    :root{
+      --bg:#0b1220;--bg-soft:#111a2e;--fg:#e8eefc;--muted:#99a7c2;--acc:#ffd166;--acc-2:#55d6be;--shadow:0 10px 25px rgba(0,0,0,.35);--radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;}
+    a{color:var(--acc)}
+    .wrap{width:min(1100px,92vw);margin:0 auto}
+    header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg,rgba(11,18,32,.95),rgba(11,18,32,.6));backdrop-filter:saturate(150%) blur(8px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit}
+    .brand-logo{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#1e2a47,#0b1220);box-shadow:var(--shadow)}
+    .brand h1{font-size:20px;line-height:1.1;margin:0;font-weight:800;letter-spacing:.2px}
+    .tag{font-size:12px;color:var(--muted)}
+    .navlinks{display:flex;gap:16px;align-items:center}
+    .navlinks a{padding:8px 12px;border-radius:999px;text-decoration:none;color:var(--fg);opacity:.9}
+    .navlinks a:hover{background:rgba(255,255,255,.08);opacity:1}
+    .btn{background:var(--acc);color:#1a1200 !important;font-weight:700}
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:26px;align-items:center;padding:38px 0 26px}
+    .hero-card{background:radial-gradient(1200px 600px at 20% -20%,rgba(255,209,102,.18),transparent 40%),var(--bg-soft);border:1px solid rgba(255,255,255,.06);padding:28px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .headline{font-size:46px;line-height:1.05;margin:6px 0 8px;font-weight:900}
+    .sub{color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .cta a{display:inline-flex;align-items:center;gap:8px;padding:12px 16px;border-radius:999px;text-decoration:none;background:#1b2846;border:1px solid rgba(255,255,255,.08);color:var(--fg)}
+    .cta a.primary{background:var(--acc);color:#1a1200;border:none;font-weight:800}
+    .hero-img{border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.06);box-shadow:var(--shadow)}
+    .hero-img img{display:block;width:100%;height:100%;object-fit:cover}
+    section{padding:28px 0}
+    h2{font-size:28px;margin:0 0 14px}
+    .grid{display:grid;gap:16px}
+    .cards-3{grid-template-columns:repeat(3,1fr)}
+    .card{background:var(--bg-soft);border:1px solid rgba(255,255,255,.06);padding:18px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .muted{color:var(--muted)}
+    .menu-item{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,.08)}
+    .event{display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:12px;border:1px dashed rgba(255,255,255,.12)}
+    .hours{columns:2;gap:26px}
+    .map{border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.06);box-shadow:var(--shadow)}
+    footer{padding:26px 0 40px;color:var(--muted);border-top:1px solid rgba(255,255,255,.06);margin-top:20px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.cards-3{grid-template-columns:1fr}.hours{columns:1}.navlinks{display:none}.nav .menu-toggle{display:inline-flex}}
+    @media(min-width:901px){.nav .menu-toggle{display:none}}
+    dialog{border:none;border-radius:16px;padding:0;background:rgba(17,26,46,.98);color:var(--fg);width:min(520px,92vw)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top"><span class="brand-logo">🦉</span><div><h1>The Owl's Nest</h1><div class="tag">West Peoria, Illinois</div></div></a>
+      <nav class="navlinks"><a href="#menu">Menu</a><a href="#specials">Specials</a><a href="#events">Events</a><a href="#hours-location">Hours & Location</a><a class="btn" href="#contact">Contact</a></nav>
+      <button class="menu-toggle" onclick="menu.showModal()">Menu ▾</button>
+      <dialog id="menu" onclick="this.close()"><div class="sheet-head"><strong>The Owl's Nest</strong><button onclick="menu.close()">×</button></div><div class="sheet-body" onclick="event.stopPropagation()"><a href="#menu" onclick="menu.close()">Menu</a><a href="#specials" onclick="menu.close()">Specials</a><a href="#events" onclick="menu.close()">Events</a><a href="#hours-location" onclick="menu.close()">Hours & Location</a><a href="#contact" onclick="menu.close()">Contact</a></div></dialog>
+    </div>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="tag">Neighborhood Bar • Since 2025</div>
+        <h2 class="headline">Cold Drinks. Game‑Day Energy. Night‑Owl Vibes.</h2>
+        <p class="sub">Welcome to <strong>The Owl's Nest</strong>—your spot in West Peoria for friendly faces, big screens, and weekend specials. Come for the wings, stay for the wins.</p>
+        <div class="cta">
+          <a class="primary" href="tel:+1-309-676-0853">Call now</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=The+Owl%27s+Nest+2128+W+Callender+Ave+West+Peoria+IL+61604" target="_blank">Get directions</a>
+          <a href="#events">This week’s events</a>
+        </div>
+        <p class="muted"><small>Must be 21+ with valid ID • Please drink responsibly</small></p>
+      </div>
+      <figure class="hero-img"><img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?q=80&w=1600&auto=format&fit=crop" alt="Bar interior"/></figure>
+    </section>
+
+    <section id="hours-location">
+      <h2>Hours & Location</h2>
+      <div class="grid" style="grid-template-columns:1.1fr 1fr;gap:22px">
+        <div class="card">
+          <h3>Visit Us</h3>
+          <p><strong>The Owl's Nest</strong><br><span class="muted">2128 W Callender Ave, West Peoria, IL 61604</span></p>
+          <div class="hours">
+            <p><strong>Mon–Thu</strong><br><span class="muted">3 PM – 12 AM</span></p>
+            <p><strong>Fri</strong><br><span class="muted">3 PM – 2 AM</span></p>
+            <p><strong>Sat</strong><br><span class="muted">11 AM – 2 AM</span></p>
+            <p><strong>Sun</strong><br><span class="muted">11 AM – 12 AM</span></p>
+          </div>
+          <p><a href="tel:+1-309-676-0853">(309) 676‑0853</a> • <a href="mailto:hello@owlsnestpeoria.com">hello@owlsnestpeoria.com</a></p>
+          <div class="cta"><a class="primary" href="https://www.google.com/maps/search/?api=1&query=The+Owl%27s+Nest+2128+W+Callender+Ave+West+Peoria+IL+61604" target="_blank">Open in Maps</a><a href="#contact">Message us</a></div>
+        </div>
+        <div class="map">
+          <iframe title="Map" src="https://www.google.com/maps?q=2128+W+Callender+Ave,+West+Peoria,+IL+61604&output=embed" width="100%" height="360" style="border:0" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>© <span id="y"></span> The Owl's Nest • West Peoria, IL</div>
+      <div class="muted" style="margin-top:6px;font-size:14px">Site by The Owl's Nest with a little help from ChatGPT. 🌙</div>
+    </div>
+  </footer>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarOrPub",
+    "name": "The Owl's Nest",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2128 W Callender Ave",
+      "addressLocality": "West Peoria",
+      "addressRegion": "IL",
+      "postalCode": "61604",
+      "addressCountry": "US"
+    },
+    "telephone": "+1-309-676-0853",
+    "servesCuisine": ["Bar Food", "American"],
+    "url": "https://your-domain.com",
+    "image": ["https://images.unsplash.com/photo-1543007630-9710e4a00a20?q=80&w=1600&auto=format&fit=crop"],
+    "priceRange": "$$",
+    "openingHours": ["Mo-Th 15:00-24:00","Fr 15:00-02:00","Sa 11:00-02:00","Su 11:00-24:00"]
+  }
+  </script>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
